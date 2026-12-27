@@ -406,7 +406,7 @@ TURNSTILE_SECRET_KEY=your-turnstile-secret-key-here
 
 - **Official Facebook Page**: [facebook.com/Affan-er-Tong](https://www.facebook.com/people/Affan-er-Tong/61568027547475/)
 - **Official Facebook Group**: [Affan er Tong Facebook Group](https://www.facebook.com/groups/1430127851736351/)
-- **Engineered & Managed by**: [MHS](https://meherabhs.netlify.app)
+- **Engineered & Managed by**: [MHS](https://meherabhs.pages.dev)
 
 ---
 
